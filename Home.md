@@ -37,6 +37,7 @@ Steps to check the diff:
 
 ### Log:
 
-| Date       | Status     |
-|:---------- |:---------- |
-| 2020-01-20 | Up to date |
+| Date       | Status                              |
+|:---------- |:----------------------------------- |
+| 2020-01-20 | Up to date                          |
+| 2024-12-11 | [Updated](/Unidata/.github/pull/10) |
